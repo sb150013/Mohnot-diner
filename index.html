@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohnot Diners</title>
+    
+    <style>
+        /* 1. Global Styles */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .menu-container {
+            max-width: 600px;
+            background: white;
+            margin: 0 auto; /* Centers the menu */
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+        }
+
+        /* 2. Typography */
+        h1 {
+            text-align: center;
+            color: #d35400; /* Burnt orange color */
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            border-bottom: 2px solid #d35400;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        /* 3. The Menu Item Layout */
+        .menu-item {
+            display: flex;             /* This makes name and price sit side-by-side */
+            justify-content: space-between; /* Pushes name to left, price to right */
+            align-items: baseline;     /* Aligns text nicely */
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .description {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .price {
+            color: #d35400;
+        }
+
+        /* 4. Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <h1>The Mohnot Diners</h1>
+        <p style="text-align: center;">Today's Special</p>
+
+        <h3>Signature Dishes</h3>
+        
+        <div class="menu-item">
+            <span>Soup</span>
+            <span class="price">3 hugs</span>
+        </div>
+        <div class="description"> Tomato <br>
+Palak</div>
+
+        <div class="menu-item">
+            <span>Main course</span>
+            <span class="price">2 Hugs + 2 Kissu</span>
+        </div>
+        <div class="description"> Pancake <br> 
+Waffle <br>
+Salad </div>
+
+        <div class="menu-item">
+            <span>Sweet</span>
+            <span class="price">1 Kissu</span>
+        </div>
+        <div class="description">Sandesh <br> Thor <br> Strawberry cream </div>
+
+        <h3>Drinks</h3>
+
+        <div class="menu-item">
+            <span>Hot Chocolate</span>
+            <span class="price">Free</span>
+        </div>
+        <div class="description">Made with Love</div>
+
+        <div class="menu-item">
+            <span>Lemonade</span>
+            <span class="price">Free</span>
+        </div>
+        <div class="description">Made With Love</div>
+
+        <div class="footer">
+            <p>Pure Vegetarian</p>
+        </div>
+    </div>
+
+</body>
+</html>
